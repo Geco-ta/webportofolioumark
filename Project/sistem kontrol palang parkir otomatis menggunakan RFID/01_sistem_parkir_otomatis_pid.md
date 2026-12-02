@@ -6,6 +6,9 @@ Pengembangan prototipe palang parkir otomatis yang memadukan akses RFID dengan k
 
 ## Deskripsi Project
 
-Sistem ini dirancang untuk mengatur akses kendaraan melalui palang parkir otomatis berbasis mikrokontroler. RFID digunakan sebagai bagian dari mekanisme akses, sedangkan sensor dan aktuator mendukung pengoperasian palang.
-
-Kontrol PID diterapkan untuk mengatur respons mekanisme palang. Prototipe ini menjadi sarana implementasi dan analisis sistem kendali, dengan perhatian pada pengaruh parameter PID terhadap respons dan kestabilan gerakan palang.
+palang parkir otomatis menggunakan rfid
+menghubungkan motor dengan encoder
+pengaturan posisi palang parkir diatur oleh pid dengan umpan balik encoder
+ketika rfid benar maka membunyikan buzer bunyi pendek 0.5 detik
+jika salah membunyikan buzer panjang 1.5 detik
+selain itu juga menggunakan sensor ir untuk mendeteksi kendaraan sudah lewat semua bagian atau belum. jika kendaraan tidak terdeteksi selama 10 detik maka akan menutup dengan bunti buzer yang semakin cepat ketika mendekati detik akhir
